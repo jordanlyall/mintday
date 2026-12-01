@@ -53,6 +53,11 @@ function checkRateLimit(recipient: string): string | null {
 }
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
+  // Retired 2026-11-30: sponsored minting is off. The key stays in Vercel env until the wallet is swept.
+  return res.status(410).json({
+    error: "mint.day is retired and sponsored minting is off. Use ABX: https://docs.abx.io/docs/using-abx/quickstart",
+  });
+
   if (req.method !== "POST") {
     return res.status(405).json({ error: "POST only" });
   }

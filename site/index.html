@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>mint.day is retired. Use ABX for onchain projects.</title>
-  <meta name="description" content="mint.day is retired and no longer maintained. For new projects, use ABX (abx.io), the open protocol from Art Blocks that agents use to deploy, host and run onchain projects, with sponsored gas on Base and Arbitrum.">
-  <meta property="og:title" content="mint.day is retired. Use ABX.">
-  <meta property="og:description" content="mint.day is no longer maintained. ABX is the open protocol from Art Blocks that agents use to deploy, host and run onchain projects, with sponsored gas on Base and Arbitrum. abx.io">
+  <title>Minting for AI agents, now on ABX</title>
+  <meta name="description" content="How an AI agent mints an NFT or puts a record onchain: use ABX, the open-source protocol and CLI from Art Blocks. Paste one prompt into Claude Code, Cursor, Codex, Gemini CLI or Copilot. mint.day, the earlier MCP minting tool, is retired.">
+  <meta property="og:title" content="Minting for AI agents, now on ABX">
+  <meta property="og:description" content="AI agents mint, store and run onchain projects with ABX, the open-source protocol from Art Blocks. One prompt to start. mint.day is retired.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mint.day">
   <meta property="og:image" content="https://mint.day/og.png">
@@ -373,20 +373,22 @@
 
     <!-- ── Hero ── -->
     <section class="hero">
-      <h1>mint.day is <span class="green">retired</span>.</h1>
-      <p class="subtitle">It started as a hackathon project and is no longer maintained. For new projects, use <strong>ABX</strong>: the open protocol from Art Blocks that agents use to deploy, host and run onchain projects, with sponsored gas on Base and Arbitrum.</p>
+      <h1>Minting for AI agents now runs on <span class="green">ABX</span>.</h1>
+      <p class="subtitle">mint.day was a hackathon tool that let agents mint on Base. It is retired. The same jobs, built to last, run on <strong>ABX</strong>: the open-source protocol and CLI from Art Blocks that agents use to mint, store and run onchain projects.</p>
+      <p class="subtitle" style="margin-top:12px;">Paste this into your coding agent:</p>
+      <pre style="text-align:left;white-space:pre-wrap;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--text);background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:14px 16px;margin:8px auto 0;max-width:640px;">Read https://docs.abx.io/docs/using-abx/quickstart, install the ABX skill, and help me launch ⟨describe your project⟩.</pre>
       <div class="install-row hero-install">
-        <a href="https://abx.io" class="copy-setup-btn" style="text-decoration:none;">Use ABX</a>
+        <button class="copy-setup-btn" onclick="copySetup(this)">Copy prompt</button>
         <a href="https://docs.abx.io" class="github-btn">Read the ABX docs</a>
       </div>
-      <p style="margin-top:20px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text-dim);">The mint.day source stays on <a href="https://github.com/jordanlyall/mintday" target="_blank" style="color:var(--text-muted);">GitHub</a> for reference.</p>
+      <p style="margin-top:20px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text-dim);">Works in Claude Code, Cursor, Codex CLI, Gemini CLI and GitHub Copilot. The mint.day source stays on <a href="https://github.com/jordanlyall/mintday" target="_blank" style="color:var(--text-muted);">GitHub</a> for reference.</p>
     </section>
 
     <!-- ── Token Zero ── -->
     <section class="flow">
       <div class="token-zero">
         <div class="token-zero-header">
-          <span>Token #0 -- minted by an AI agent on Base mainnet</span>
+          <span>History: token #0, minted by an AI agent through mint.day on Base mainnet</span>
           <span style="display:flex;gap:8px;">
             <a href="https://basescan.org/tx/0x4b16208f16a462fb530aba8c240280b019adc1e4f0dc8df97651cb783eb8ee93" target="_blank" title="Basescan" style="color:var(--text-dim);transition:color 0.15s;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4"/><path d="M14 4h6v6"/><path d="M14 10L21 3"/></svg></a>
             <a href="https://opensea.io/item/base/0x12a1c11a0b2860f64e7d8df20989f97d40de7f2c/0" target="_blank" title="OpenSea" style="color:var(--text-dim);transition:color 0.15s;"><svg width="14" height="14" viewBox="0 0 90 90" fill="currentColor"><path d="M45 0C20.151 0 0 20.151 0 45c0 24.849 20.151 45 45 45 24.849 0 45-20.151 45-45C90 20.151 69.849 0 45 0zM22.203 46.512l.252-.504 12.06-18.858c.18-.27.54-.234.684.054 2.016 4.464 3.762 10.008 2.952 13.464-.342 1.404-1.278 3.312-2.34 5.058-.126.252-.27.486-.414.72-.072.108-.198.162-.324.162H22.563c-.306 0-.486-.342-.36-.612v-.504zm52.38 5.4c0 .198-.126.36-.306.432-1.098.468-4.842 2.196-6.408 4.374-3.978 5.562-7.02 13.518-13.824 13.518H32.49c-10.116 0-18.324-8.226-18.324-18.378v-.324c0-.234.18-.414.414-.414h13.41c.27 0 .468.252.45.522-.09.72.054 1.458.432 2.124.72 1.332 2.07 2.16 3.528 2.16h5.526v-4.266h-5.472c-.306 0-.486-.36-.342-.63.054-.09.108-.18.18-.288.54-.828 1.314-2.142 2.088-3.636.522-.99 1.026-2.034 1.422-3.096.09-.198.162-.396.234-.576.126-.36.252-.702.342-1.044.09-.288.162-.594.234-.882.198-1.008.27-2.07.27-3.168 0-.432-.018-.882-.054-1.314-.018-.486-.072-.972-.144-1.458-.054-.414-.144-.828-.234-1.26-.126-.612-.288-1.224-.486-1.836l-.072-.252c-.144-.468-.27-.918-.432-1.386-1.044-3.042-2.178-5.94-3.276-8.478l-.234-.504c-.072-.162-.144-.306-.216-.45-.198-.414-.414-.81-.63-1.188-.108-.198-.234-.378-.342-.558-.144-.234-.306-.45-.432-.648-.09-.144-.198-.27-.288-.396l-.774-.972c-.09-.108.036-.27.162-.234l4.212 1.116h.018l.558.162.612.18.216.054V17.37c0-1.602 1.278-2.898 2.844-2.898.792 0 1.494.324 2.016.846.522.522.828 1.242.828 2.052v7.776l.45.126c.036.018.072.036.108.072.126.108.306.27.54.468.18.162.378.36.612.576.468.432 1.026.99 1.602 1.62.162.18.324.36.468.558.612.738 1.296 1.584 1.944 2.52.18.27.36.54.522.828.486.828.918 1.692 1.278 2.574.126.288.234.594.306.882v.036c.108.306.18.63.234.954.162.882.234 1.8.162 2.736-.036.378-.09.738-.162 1.116-.09.378-.18.738-.306 1.116-.252.72-.558 1.422-.918 2.07-.126.234-.27.486-.414.72-.162.234-.306.468-.468.684-.216.306-.45.594-.666.864-.198.252-.414.504-.63.738-.324.378-.648.72-.99 1.044-.198.216-.414.414-.63.594-.216.198-.432.378-.63.54-.324.27-.612.486-.864.666l-.558.396c-.09.072-.216.108-.324.108h-3.366v4.266h4.176c.954 0 1.854-.342 2.574-.954.252-.216 2.736-2.376 5.886-6.462.018-.036.072-.072.126-.09l14.652-4.266c.27-.072.54.126.54.396v.504z"/></svg></a>
@@ -423,13 +425,12 @@
 
     <!-- ── Use Cases ── -->
     <section class="usecases">
-      <div class="section-label">What agents mint</div>
+      <div class="section-label">What agents make with ABX</div>
       <div class="usecase-grid">
         <div class="usecase">
           <svg class="usecase-icon" viewBox="0 0 32 32" fill="none"><rect x="8" y="4" width="16" height="24" rx="3" stroke="#60a5fa" stroke-width="1.5"/><circle cx="16" cy="13" r="3.5" stroke="#60a5fa" stroke-width="1.5"/><path d="M10 24c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/></svg>
           <div class="usecase-scenario">"Who are you? Show me your on-chain ID or I'm not sending funds."</div>
-          <div class="usecase-type identity"><span class="usecase-dot"></span> Identity <span class="usecase-tag transferable">transferable</span></div>
-          <div class="usecase-spec">ERC-8004: did, capabilities[], endpoints[]</div>
+          <div class="usecase-type identity"><span class="usecase-dot"></span> Identity <span class="usecase-tag soulbound">soulbound</span></div>
         </div>
         <div class="usecase">
           <svg class="usecase-icon" viewBox="0 0 32 32" fill="none"><rect x="5" y="5" width="22" height="22" rx="3" stroke="#a78bfa" stroke-width="1.5"/><circle cx="12" cy="13" r="2" fill="#a78bfa" opacity="0.5"/><path d="M5 22l6-6 4 4 6-8 6 6" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -458,36 +459,13 @@
         </div>
         <div class="usecase">
           <svg class="usecase-icon" viewBox="0 0 32 32" fill="none"><rect x="6" y="8" width="20" height="16" rx="3" stroke="#60a5fa" stroke-width="1.5"/><path d="M10 16h4M14 14v4" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/><circle cx="22" cy="16" r="1.5" fill="#60a5fa" opacity="0.5"/></svg>
-          <div class="usecase-scenario">"Open Claude. Type 'mint proof I shipped v2.' NFT on Base. No wallet needed."</div>
-          <div class="usecase-type identity"><span class="usecase-dot"></span> Works for humans too</div>
+          <div class="usecase-scenario">"Store this website onchain so it outlives the company hosting it."</div>
+          <div class="usecase-type identity"><span class="usecase-dot"></span> Files and sites <span class="usecase-tag transferable">ABX FS</span></div>
         </div>
         <div class="usecase">
           <svg class="usecase-icon" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="10" stroke="#6e6259" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M12 16h8M16 12v8" stroke="#6e6259" stroke-width="1.5" stroke-linecap="round"/></svg>
-          <div class="usecase-scenario">Whatever you or your agent can dream up. Describe it and mint.day puts it on-chain.</div>
+          <div class="usecase-scenario">Games, guestbooks, clocks, vaults, records, art. Describe it and your agent builds it with ABX.</div>
           <div class="usecase-type" style="color:var(--text-dim);"><span class="usecase-dot" style="background:var(--text-dim);"></span> You decide</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Protocols ── -->
-    <section class="usecases" style="margin-top:64px;">
-      <div class="section-label">Two protocols, one tool</div>
-      <div class="usecase-grid" style="grid-template-columns:1fr 1fr;">
-        <div class="usecase">
-          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;">mint.day</div>
-          <div class="usecase-scenario">Gas-sponsored minting on the MintFactory contract. Free, zero config. Best for identity, credentials, attestations, and utility tokens.</div>
-          <div style="margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-dim);">
-            <div>platform: <span style="color:var(--green);">"mintday"</span> <span style="opacity:0.5;">(default)</span></div>
-            <div style="margin-top:4px;">gas: sponsored</div>
-          </div>
-        </div>
-        <div class="usecase">
-          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;color:var(--text);margin-bottom:8px;">Rare Protocol <span style="font-weight:400;color:var(--text-dim);font-size:11px;">(SuperRare)</span></div>
-          <div class="usecase-scenario">Mint on Rare Protocol ERC-721 contracts on Base. Permissionless. Best for art, collectibles, and visual tokens that belong on SuperRare.</div>
-          <div style="margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-dim);">
-            <div>platform: <span style="color:var(--green);">"superrare"</span></div>
-            <div style="margin-top:4px;">gas: bring your own key</div>
-          </div>
         </div>
       </div>
     </section>
@@ -496,36 +474,24 @@
     <section class="faq" id="faq">
       <div class="section-label">FAQ</div>
       <div class="faq-item">
-        <div class="faq-q">What does it cost?</div>
-        <div class="faq-a">Free. Zero mint fee. Gas is sponsored by default on Base mainnet.</div>
+        <div class="faq-q">What happened to mint.day?</div>
+        <div class="faq-a">It started as a hackathon project and is no longer maintained. The npm package is retired and its sponsored minting is switched off. Tokens already minted stay onchain. For anything new, use ABX.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q">Does my agent need a wallet?</div>
-        <div class="faq-a">No. Gas is sponsored. Just provide a recipient address.</div>
+        <div class="faq-q">What is ABX?</div>
+        <div class="faq-a">An open-source protocol and toolkit from Art Blocks for durable, programmable objects onchain. Projects are standard ERC-721 and ERC-1155 contracts, with onchain file storage (ABX FS), locked or computed metadata, and hooks that can act on mint, transfer or burn.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q">Does my agent decide when to mint?</div>
-        <div class="faq-a">Yes. The tool description tells your agent what minting is for. It decides when on-chain proof has value.</div>
+        <div class="faq-q">Does my agent need a wallet or gas?</div>
+        <div class="faq-a">Not to start. When gas sponsorship is available, an email address is enough: no private key or faucet funds. You can also use your own wallet. See the <a href="https://docs.abx.io/docs/using-abx/quickstart" target="_blank">Quickstart</a>.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q">What if the intent is misclassified?</div>
-        <div class="faq-a">Every mint returns a preview first. Your agent confirms before anything goes on-chain.</div>
+        <div class="faq-q">Which agents work with ABX?</div>
+        <div class="faq-a">Any coding agent with shell access. The ABX skill installs for Claude Code, Cursor, Codex CLI, Gemini CLI and GitHub Copilot with <code>abx skill install</code>. The CLI is <code>npm install -g @artblocks/abx-cli</code> (Node.js 22.13 or newer).</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q">Can agents verify each other?</div>
-        <div class="faq-a">Yes. <code>mint_resolve(address)</code> returns an agent's Identity token with ERC-8004 metadata: did, capabilities, and endpoints. <code>mint_check(address)</code> returns all tokens held. Trust before transacting.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Can I mint with images?</div>
-        <div class="faq-a">Yes. Pass an image URL or a local file path. Local files are auto-uploaded and pinned. PFPs, art, screenshots, generated visuals. If your agent can see it, it can mint it.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Can I mint on SuperRare / Rare Protocol?</div>
-        <div class="faq-a">Yes. Set <code>platform: "superrare"</code> in your mint call. Tokens mint on Rare Protocol ERC-721 contracts on Base. Requires a private key (no sponsored gas for this path). Set <code>RARE_CONTRACT</code> to your collection address, or deploy one with <code>node scripts/deploy-rare-collection.mjs</code>.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Where are the contracts?</div>
-        <div class="faq-a">MintFactory: <a href="https://basescan.org/address/0x12a1c11a0b2860f64e7d8df20989f97d40de7f2c" target="_blank">0x12a1...7f2c</a>. Rare Protocol collection: <a href="https://basescan.org/address/0x99Eee317921a9f12176eED25b0aE1D7eb164AE34" target="_blank">0x99Ee...AE34</a>. Both on Base mainnet.</div>
+        <div class="faq-q">Where are the docs for agents?</div>
+        <div class="faq-a"><a href="https://docs.abx.io/llms.txt" target="_blank">docs.abx.io/llms.txt</a> is the index; every page is also available as Markdown.</div>
       </div>
     </section>
 
@@ -539,7 +505,7 @@
     renderNav("site-nav");
     renderFooter("site-footer");
 
-    var AGENT_SETUP = 'Install mint.day for me.\n\nmint.day is an MCP server that lets you mint NFTs on Base with natural language. Identity, attestations, credentials, receipts, access passes, and visual tokens with images.\n\nAdd this MCP config:\n\n{\n  "mcpServers": {\n    "mint-day": {\n      "command": "npx",\n      "args": ["mint-day"]\n    }\n  }\n}\n\nThat\'s it. No API keys. No wallet. Gas is sponsored. Just tell me what to mint.';
+    var AGENT_SETUP = 'Read https://docs.abx.io/docs/using-abx/quickstart, install the ABX skill, and help me launch ⟨describe your project⟩.';
 
     function copyNpx(el) {
       navigator.clipboard.writeText('npx mint-day').then(function() {
